@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Güneş Sistemi - Kozmik Evren | Elif Su Yılmaz</title>
+    <meta name="description"
+        content="Güneş sistemimiz ve 8 gezegeni hakkında detaylı bilgiler. Merkür'den Neptün'e tüm gezegenler.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/solar-system.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Kozmik Evren</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="solar-system.html" class="nav-link active">Güneş Sistemi</a></li>
+                <li><a href="stars.html" class="nav-link">Yıldızlar</a></li>
+                <li><a href="galaxies.html" class="nav-link">Galaksiler</a></li>
+                <li><a href="cosmic-models.html" class="nav-link">Kozmik Modeller</a></li>
+                <li><a href="about.html" class="nav-link">Hakkında</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">☀️ Güneş Sistemi</h1>
+            <p class="page-subtitle">Evimiz olan gezegen sistemini keşfedin</p>
+        </div>
+    </section>
+
+    <!-- Solar System Overview -->
+    <section class="overview-section">
+        <div class="container">
+            <div class="overview-content">
+                <h2>Güneş Sistemimiz</h2>
+                <p>Güneş sistemi, Güneş'in ve onun gravitasyonel çekimi altındaki tüm gök cisimlerinin oluşturduğu
+                    sistemdir. 4.6 milyar yıl önce dev bir gaz ve toz bulutunun çökmesiyle oluşmuştur.</p>
+                <p>Sistemimizde 8 gezegen, 5 cüce gezegen, 200'den fazla uydu, milyonlarca asteroid ve kuyruklu yıldız
+                    bulunmaktadır.</p>
+                <div class="overview-stats">
+                    <div class="overview-stat">
+                        <span class="stat-value">8</span>
+                        <span class="stat-label">Gezegen</span>
+                    </div>
+                    <div class="overview-stat">
+                        <span class="stat-value">4.6B</span>
+                        <span class="stat-label">Yıl Yaşında</span>
+                    </div>
+                    <div class="overview-stat">
+                        <span class="stat-value">200+</span>
+                        <span class="stat-label">Uydu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planets Section -->
+    <section class="planets-section">
+        <div class="container">
+            <h2 class="section-title">Gezegenler</h2>
+
+            <!-- Mercury -->
+            <div class="planet-card" data-planet="mercury">
+                <div class="planet-visual">
+                    <div class="planet-sphere mercury-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🪐 Merkür</h3>
+                    <p class="planet-tagline">En küçük ve Güneş'e en yakın gezegen</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">4,879 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">57.9 milyon km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">88 Dünya günü</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">0</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Merkür, yüzey sıcaklığının gündüz 430°C'ye ulaşıp gece -180°C'ye
+                        düştüğü, atmosferi neredeyse olmayan, kraterlere dolu bir kayalık gezegendir.</p>
+                </div>
+            </div>
+
+            <!-- Venus -->
+            <div class="planet-card reversed" data-planet="venus">
+                <div class="planet-visual">
+                    <div class="planet-sphere venus-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🌟 Venüs</h3>
+                    <p class="planet-tagline">Güneş sisteminin en sıcak gezegeni</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">12,104 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">108.2 milyon km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">225 Dünya günü</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">0</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Venüs, yoğun CO₂ atmosferi nedeniyle sera etkisiyle 465°C'ye ulaşan
+                        yüzey sıcaklığı ile Güneş sisteminin en sıcak gezegenidir. Sabah ve akşam yıldızı olarak
+                        bilinir.</p>
+                </div>
+            </div>
+
+            <!-- Earth -->
+            <div class="planet-card" data-planet="earth">
+                <div class="planet-visual">
+                    <div class="planet-sphere earth-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🌍 Dünya</h3>
+                    <p class="planet-tagline">Mavi gezegen - Evimiz</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">12,742 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">149.6 milyon km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">365.25 gün</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">1 (Ay)</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Dünya, bildiğimiz tek yaşam barındıran gezegen. %71'i su ile kaplı,
+                        manyetik alana ve oksijen içeren atmosfere sahip benzersiz bir dünya.</p>
+                </div>
+            </div>
+
+            <!-- Mars -->
+            <div class="planet-card reversed" data-planet="mars">
+                <div class="planet-visual">
+                    <div class="planet-sphere mars-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🔴 Mars</h3>
+                    <p class="planet-tagline">Kızıl gezegen</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">6,779 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">227.9 milyon km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">687 Dünya günü</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">2 (Phobos, Deimos)</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Mars, demir oksit nedeniyle kızılımsı renkte görünen kayalık bir
+                        gezegen. Güneş sisteminin en büyük yanardağı Olympus Mons burada yer alır.</p>
+                </div>
+            </div>
+
+            <!-- Jupiter -->
+            <div class="planet-card" data-planet="jupiter">
+                <div class="planet-visual">
+                    <div class="planet-sphere jupiter-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🌪️ Jüpiter</h3>
+                    <p class="planet-tagline">Gaz devi - En büyük gezegen</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">139,820 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">778.5 milyon km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">12 Dünya yılı</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">79</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Jüpiter, Güneş sisteminin en büyük gezegeni. Büyük Kırmızı Leke adlı
+                        dev fırtınası 300 yıldır sürüyor. Güçlü manyetik alana sahip gaz devi.</p>
+                </div>
+            </div>
+
+            <!-- Saturn -->
+            <div class="planet-card reversed" data-planet="saturn">
+                <div class="planet-visual">
+                    <div class="planet-sphere saturn-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>💍 Satürn</h3>
+                    <p class="planet-tagline">Halkalı güzellik</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">116,460 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">1.4 milyar km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">29 Dünya yılı</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">82</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Satürn, muhteşem halka sistemiyle tanınan gaz devi. Halkalar buz ve
+                        kaya parçalarından oluşur. En büyük uydusu Titan, atmosferi olan tek uydudur.</p>
+                </div>
+            </div>
+
+            <!-- Uranus -->
+            <div class="planet-card" data-planet="uranus">
+                <div class="planet-visual">
+                    <div class="planet-sphere uranus-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>💎 Uranüs</h3>
+                    <p class="planet-tagline">Buz devi - Yatık gezegen</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">50,724 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">2.9 milyar km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">84 Dünya yılı</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">27</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Uranüs, 98° yatık eksen eğimi nedeniyle "yatık" gezegen olarak
+                        bilinir. Metan gazı nedeniyle mavimsi-yeşil renkte görünür.</p>
+                </div>
+            </div>
+
+            <!-- Neptune -->
+            <div class="planet-card reversed" data-planet="neptune">
+                <div class="planet-visual">
+                    <div class="planet-sphere neptune-sphere"></div>
+                </div>
+                <div class="planet-info">
+                    <h3>🌊 Neptün</h3>
+                    <p class="planet-tagline">En uzak buz devi</p>
+                    <div class="planet-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Çap:</span>
+                            <span class="detail-value">49,244 km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Güneş'e uzaklık:</span>
+                            <span class="detail-value">4.5 milyar km</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Yörünge süresi:</span>
+                            <span class="detail-value">165 Dünya yılı</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Uydu sayısı:</span>
+                            <span class="detail-value">14</span>
+                        </div>
+                    </div>
+                    <p class="planet-description">Neptün, Güneş'ten en uzak gezegen. Güneş sisteminin en güçlü
+                        rüzgarlarına (2,000 km/s) sahip koyu mavi buz devi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kozmik Evren</h3>
+                    <p>Astronomi ve uzay bilimleri hakkında kapsamlı bir rehber.</p>
+                    <p class="footer-author">Geliştirici: <strong>Elif Su Yılmaz</strong></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Keşfet</h4>
+                    <ul>
+                        <li><a href="solar-system.html">Güneş Sistemi</a></li>
+                        <li><a href="stars.html">Yıldızlar</a></li>
+                        <li><a href="galaxies.html">Galaksiler</a></li>
+                        <li><a href="cosmic-models.html">Kozmik Modeller</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Bilgi</h4>
+                    <ul>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="about.html#sources">Kaynaklar</a></li>
+                        <li><a href="about.html#contact">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kozmik Evren. Tüm hakları saklıdır. | Elif Su Yılmaz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

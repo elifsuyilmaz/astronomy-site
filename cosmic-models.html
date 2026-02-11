@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kozmik Modeller - 3D Evren Simülasyonları | Elif Su Yılmaz</title>
+    <meta name="description"
+        content="İnteraktif 3D kozmik modeller. Samanyolu galaksisi, kara delik, güneş sistemi simülasyonları.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/cosmic-models.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Kozmik Evren</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="solar-system.html" class="nav-link">Güneş Sistemi</a></li>
+                <li><a href="stars.html" class="nav-link">Yıldızlar</a></li>
+                <li><a href="galaxies.html" class="nav-link">Galaksiler</a></li>
+                <li><a href="cosmic-models.html" class="nav-link active">Kozmik Modeller</a></li>
+                <li><a href="about.html" class="nav-link">Hakkında</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">🌐 Kozmik Modeller</h1>
+            <p class="page-subtitle">İnteraktif 3D modeller ile evreni deneyimleyin</p>
+        </div>
+    </section>
+
+    <!-- Interactive Models Section -->
+    <section class="models-section">
+        <div class="container">
+            <!-- Solar System Model -->
+            <div class="model-card" id="solar-system-model">
+                <div class="model-header">
+                    <h2>☀️ Güneş Sistemi Simülasyonu</h2>
+                    <p>Gezegenlerin Güneş etrafındaki yörünge hareketlerini izleyin</p>
+                </div>
+                <div class="model-canvas" id="solar-system-canvas"></div>
+                <div class="model-controls">
+                    <button class="control-btn" id="solar-play">▶ Başlat</button>
+                    <button class="control-btn" id="solar-pause">⏸ Duraklat</button>
+                    <button class="control-btn" id="solar-reset">↻ Sıfırla</button>
+                    <label class="speed-control">
+                        <span>Hız:</span>
+                        <input type="range" id="solar-speed" min="0.1" max="5" step="0.1" value="1">
+                    </label>
+                </div>
+                <div class="model-info">
+                    <p>Bu model, Güneş sistemindeki 8 gezegenin yörüngelerini göstermektedir. Gerçek ölçekler
+                        kullanılmamış, görsellik için oranlar ayarlanmıştır.</p>
+                </div>
+            </div>
+
+            <!-- Galaxy Model -->
+            <div class="model-card" id="galaxy-model">
+                <div class="model-header">
+                    <h2>🌌 Spiral Galaksi Modeli</h2>
+                    <p>Samanyolu benzeri bir spiral galaksinin yapısını keşfedin</p>
+                </div>
+                <div class="model-canvas" id="galaxy-canvas"></div>
+                <div class="model-controls">
+                    <button class="control-btn" id="galaxy-rotate">🔄 Döndür</button>
+                    <button class="control-btn" id="galaxy-stop">⏹ Durdur</button>
+                    <label class="speed-control">
+                        <span>Dönüş Hızı:</span>
+                        <input type="range" id="galaxy-speed" min="0.1" max="3" step="0.1" value="0.5">
+                    </label>
+                </div>
+                <div class="model-info">
+                    <p>Spiral galaksiler, merkezi bir çekirdek ve ondan uzanan spiral kollardan oluşur. Samanyolu da
+                        spiral bir galaksidir ve yaklaşık 200-400 milyar yıldız içerir.</p>
+                </div>
+            </div>
+
+            <!-- Black Hole Model -->
+            <div class="model-card" id="blackhole-model">
+                <div class="model-header">
+                    <h2>⚫ Kara Delik & Accretion Disk</h2>
+                    <p>Kara deliğin çevresindeki madde diskini görselleştirin</p>
+                </div>
+                <div class="model-canvas" id="blackhole-canvas"></div>
+                <div class="model-controls">
+                    <button class="control-btn" id="blackhole-start">▶ Animasyonu Başlat</button>
+                    <button class="control-btn" id="blackhole-pause">⏸ Durdur</button>
+                </div>
+                <div class="model-info">
+                    <p>Kara delikler, gravitasyonel çekimi o kadar güçlü olan nesnelerdir ki ışık bile onlardan kaçamaz.
+                        Çevresindeki madde ve gaz, kara deliğe düşerken yüksek enerjili bir disk oluşturur.</p>
+                </div>
+            </div>
+
+            <!-- Big Bang Timeline -->
+            <div id="big-bang" class="model-card timeline-card">
+                <div class="model-header">
+                    <h2>💥 Büyük Patlama Zaman Çizelgesi</h2>
+                    <p>Evrenin 13.8 milyar yıllık tarihini keşfedin</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 0</h3>
+                            <h4>Büyük Patlama</h4>
+                            <p>Evren sonsuz yoğunlukta bir noktadan genişlemeye başlar. Uzay, zaman ve madde bu anda
+                                oluşur.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 10⁻⁴³ saniye</h3>
+                            <h4>Planck Dönemi</h4>
+                            <p>Fiziğin bilinen yasalarının geçerli olmadığı ilk an. Evren inanılmaz derecede sıcak ve
+                                yoğun.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 10⁻³² saniye</h3>
+                            <h4>Enflasyon Dönemi</h4>
+                            <p>Evren, bir saniyenin trilyonda birinden daha kısa sürede üslü bir şekilde genişler.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 3 dakika</h3>
+                            <h4>Nükleosentez</h4>
+                            <p>İlk atom çekirdekleri oluşur. Hidrojen ve helyum evrenin %98'ini oluşturur.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 380,000 yıl</h3>
+                            <h4>Rekombinasyon & CMB</h4>
+                            <p>Elektronlar ve protonlar birleşerek nötr atomlar oluşturur. Işık serbest kalır (Kozmik
+                                Mikrodalga Arkaplan).</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 200 milyon yıl</h3>
+                            <h4>İlk Yıldızlar</h4>
+                            <p>Karanlık Çağ sona erer. İlk yıldızlar ve galaksiler oluşmaya başlar.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 9.2 milyar yıl</h3>
+                            <h4>Güneş Sistemi Oluşumu</h4>
+                            <p>Güneşimiz ve gezegen sistemimiz oluşur. Dünya 4.5 milyar yaşındadır.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>T = 13.8 milyar yıl</h3>
+                            <h4>Şimdi</h4>
+                            <p>Evren hala genişlemeye devam ediyor ve bu genişleme hızlanıyor. Karanlık enerji evrenin
+                                %68'ini oluşturuyor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dark Matter Section -->
+            <div id="dark-matter" class="model-card info-card">
+                <div class="model-header">
+                    <h2>🌑 Karanlık Madde</h2>
+                    <p>Evrenin görünmeyen %85'i</p>
+                </div>
+                <div class="dark-matter-viz">
+                    <div class="matter-composition">
+                        <div class="composition-item dark-matter-item">
+                            <div class="composition-bar" style="width: 85%;">
+                                <span class="composition-label">Karanlık Madde: 85%</span>
+                            </div>
+                        </div>
+                        <div class="composition-item normal-matter-item">
+                            <div class="composition-bar" style="width: 15%;">
+                                <span class="composition-label">Normal Madde: 15%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="model-info">
+                    <h3>Karanlık Madde Nedir?</h3>
+                    <p>Karanlık madde, ışık yaymayan veya yansıtmayan, sadece gravitasyonel etkilerinden varlığını
+                        bildiğimiz gizemli bir madde türüdür. Evrendeki toplam maddenin yaklaşık %85'ini oluşturur.</p>
+
+                    <h3>Nasıl Keşfedildi?</h3>
+                    <p>1930'larda Fritz Zwicky, galaksi kümelerinin gözlemlenen hızda dağılmaması gerektiğini fark etti.
+                        Görünür maddeden çok daha fazla kütle olmalıydı. Vera Rubin'in galaksi dönüş eğrileri
+                        çalışmaları da bu teoriyi destekledi.</p>
+
+                    <h3>Özellikleri</h3>
+                    <ul>
+                        <li>Işık ile etkileşmez (görünmez)</li>
+                        <li>Gravitasyonel çekim oluşturur</li>
+                        <li>Galaksilerin şeklini ve hareketini etkiler</li>
+                        <li>Evrenin büyük ölçekli yapısını şekillendirir</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kozmik Evren</h3>
+                    <p>Astronomi ve uzay bilimleri hakkında kapsamlı bir rehber.</p>
+                    <p class="footer-author">Geliştirici: <strong>Elif Su Yılmaz</strong></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Keşfet</h4>
+                    <ul>
+                        <li><a href="solar-system.html">Güneş Sistemi</a></li>
+                        <li><a href="stars.html">Yıldızlar</a></li>
+                        <li><a href="galaxies.html">Galaksiler</a></li>
+                        <li><a href="cosmic-models.html">Kozmik Modeller</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Bilgi</h4>
+                    <ul>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="about.html#sources">Kaynaklar</a></li>
+                        <li><a href="about.html#contact">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kozmik Evren. Tüm hakları saklıdır. | Elif Su Yılmaz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/cosmic-models.js"></script>
+</body>
+
+</html>

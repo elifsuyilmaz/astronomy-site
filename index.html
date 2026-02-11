@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kozmik Evren - Astronomi Rehberi | Elif Su Yılmaz</title>
+    <meta name="description" content="Astronomi, uzay bilimleri ve kozmik evren hakkında kapsamlı rehber. Gezegenler, yıldızlar, galaksiler ve daha fazlası.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Kozmik Evren</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="solar-system.html" class="nav-link">Güneş Sistemi</a></li>
+                <li><a href="stars.html" class="nav-link">Yıldızlar</a></li>
+                <li><a href="galaxies.html" class="nav-link">Galaksiler</a></li>
+                <li><a href="cosmic-models.html" class="nav-link">Kozmik Modeller</a></li>
+                <li><a href="about.html" class="nav-link">Hakkında</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div id="space-canvas"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Kozmik Evren'e</span>
+                <span class="title-line gradient-text">Hoş Geldiniz</span>
+            </h1>
+            <p class="hero-subtitle">Evrenin sırlarını keşfedin, yıldızların hikayelerini öğrenin</p>
+            <div class="hero-buttons">
+                <a href="#explore" class="btn btn-primary">Keşfetmeye Başla</a>
+                <a href="cosmic-models.html" class="btn btn-secondary">3D Modeller</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">Gezegen</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Milyar Yıldız</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌌</div>
+                    <div class="stat-number" data-target="2">0</div>
+                    <div class="stat-label">Trilyon Galaksi</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🚀</div>
+                    <div class="stat-number" data-target="13.8">0</div>
+                    <div class="stat-label">Milyar Yıl</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="explore-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Evreni Keşfedin</h2>
+                <p class="section-subtitle">Uzayın büyüleyici dünyasına adım atın</p>
+            </div>
+            <div class="explore-grid">
+                <a href="solar-system.html" class="explore-card">
+                    <div class="card-icon">☀️</div>
+                    <h3>Güneş Sistemi</h3>
+                    <p>8 gezegen ve onların uydularını keşfedin. Güneş sistemimizin yapısını öğrenin.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="stars.html" class="explore-card">
+                    <div class="card-icon">⭐</div>
+                    <h3>Yıldızlar</h3>
+                    <p>Yıldızların doğumu, yaşamı ve ölümü. Süpernovalar ve kara delikler.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="galaxies.html" class="explore-card">
+                    <div class="card-icon">🌌</div>
+                    <h3>Galaksiler</h3>
+                    <p>Samanyolu'ndan Andromeda'ya. Galaksi türleri ve evrendeki dağılımları.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="cosmic-models.html" class="explore-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Kozmik Modeller</h3>
+                    <p>3D interaktif modeller ile evreni deneyimleyin. Simülasyonlar ve animasyonlar.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Content -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Öne Çıkan Konular</h2>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <div class="featured-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="featured-overlay">
+                            <h3>Büyük Patlama Teorisi</h3>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <p>Evrenin başlangıcı ve genişlemesi hakkında en yaygın kabul gören bilimsel teori.</p>
+                        <a href="cosmic-models.html#big-bang" class="featured-link">Detaylı İncele →</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="featured-overlay">
+                            <h3>Kara Delikler</h3>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <p>Uzayın en gizemli nesneleri: Işığın bile kaçamadığı gravitasyonel alanlar.</p>
+                        <a href="stars.html#black-holes" class="featured-link">Detaylı İncele →</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="featured-overlay">
+                            <h3>Karanlık Madde</h3>
+                        </div>
+                    </div>
+                    <div class="featured-content">
+                        <p>Evrenin %85'ini oluşturan ama görünmeyen gizemli madde türü.</p>
+                        <a href="cosmic-models.html#dark-matter" class="featured-link">Detaylı İncele →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kozmik Evren</h3>
+                    <p>Astronomi ve uzay bilimleri hakkında kapsamlı bir rehber.</p>
+                    <p class="footer-author">Geliştirici: <strong>Elif Su Yılmaz</strong></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Keşfet</h4>
+                    <ul>
+                        <li><a href="solar-system.html">Güneş Sistemi</a></li>
+                        <li><a href="stars.html">Yıldızlar</a></li>
+                        <li><a href="galaxies.html">Galaksiler</a></li>
+                        <li><a href="cosmic-models.html">Kozmik Modeller</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Bilgi</h4>
+                    <ul>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="about.html#sources">Kaynaklar</a></li>
+                        <li><a href="about.html#contact">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kozmik Evren. Tüm hakları saklıdır. | Elif Su Yılmaz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/space-animation.js"></script>
+</body>
+</html>
